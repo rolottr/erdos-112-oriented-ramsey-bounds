@@ -1,0 +1,56 @@
+{
+  "problem": 112,
+  "title": "New Explicit Circulant Lower Bounds for Oriented Ramsey Numbers k(10,3), k(7,4), k(5,5), and k(4,6)",
+  "baselines": [
+    {
+      "name": "k(3,4) >= 21 (exact k(3,4) = 21 baseline)",
+      "n": 3,
+      "m": 4,
+      "N": 20,
+      "bound": 21,
+      "S": [1, 2, 4, 14, 15, 17]
+    }
+  ],
+  "records": [
+    {
+      "name": "k(10,3) >= 68",
+      "n": 10,
+      "m": 3,
+      "N": 67,
+      "bound": 68,
+      "previous_best": 61,
+      "previous_basis": "monotonicity from k(9,3) >= 61 (jsanchezs / rsvaultpudgy-create); classical R(3,10) >= 40; blowup 28",
+      "S": [6, 9, 22, 23, 36, 39, 49, 56, 63]
+    },
+    {
+      "name": "k(7,4) >= 100",
+      "n": 7,
+      "m": 4,
+      "N": 99,
+      "bound": 100,
+      "previous_best": 78,
+      "previous_basis": "monotonicity from k(6,4) >= 78 (Tyorden, Nov 2026); blowup 6*7+1 = 43",
+      "S": [3, 6, 10, 11, 13, 22, 25, 29, 32, 38, 39, 45, 56, 57, 59, 64, 75, 78, 91, 95]
+    },
+    {
+      "name": "k(5,5) >= 111",
+      "n": 5,
+      "m": 5,
+      "N": 110,
+      "bound": 111,
+      "previous_best": 78,
+      "previous_basis": "monotonicity from k(4,5) >= 78 (Zenodo 25430871, Dec 2026); blowup 4*13+1 = 53",
+      "S": [1, 4, 16, 20, 22, 28, 29, 38, 41, 46, 48, 49, 52, 60, 65, 66, 68, 70, 74, 84, 85, 86, 89, 93, 95, 103, 105, 107]
+    },
+    {
+      "name": "k(4,6) >= 112",
+      "n": 4,
+      "m": 6,
+      "N": 111,
+      "bound": 112,
+      "previous_best": 82,
+      "previous_basis": "blowup 3*27+1 = 82 (from 27-vertex TT_6-free tournament); monotonicity k(4,5) >= 78, k(3,6) >= 73",
+      "S": [9, 11, 14, 15, 18, 19, 20, 22, 28, 40, 42, 43, 49, 53, 54, 56, 59, 60, 63, 65, 74, 77, 78, 80, 82, 85, 86, 87, 88, 94, 99, 103, 105, 106, 108]
+    }
+  ]
+}
