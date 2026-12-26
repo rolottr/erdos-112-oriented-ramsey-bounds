@@ -28,8 +28,8 @@
       "m": 4,
       "N": 99,
       "bound": 100,
-      "previous_best": 78,
-      "previous_basis": "monotonicity from k(6,4) >= 78 (Tyorden, Nov 2026); blowup 6*7+1 = 43",
+      "previous_best": 84,
+      "previous_basis": "disjoint-union baseline k(7,4) >= 84 (up to 85 via k(6,4) >= 78 and k(2,4) = 8); gain +16 over 84 (+15 over 85)",
       "S": [3, 6, 10, 11, 13, 22, 25, 29, 32, 38, 39, 45, 56, 57, 59, 64, 75, 78, 91, 95]
     },
     {
@@ -38,8 +38,8 @@
       "m": 5,
       "N": 110,
       "bound": 111,
-      "previous_best": 78,
-      "previous_basis": "monotonicity from k(4,5) >= 78 (Zenodo 25430871, Dec 2026); blowup 4*13+1 = 53",
+      "previous_best": 91,
+      "previous_basis": "disjoint-union baseline k(5,5) >= 91 via k(4,5) >= 78 (Zenodo 25430871) and k(2,5) = 14; gain +20 over 91",
       "S": [1, 4, 16, 20, 22, 28, 29, 38, 41, 46, 48, 49, 52, 60, 65, 66, 68, 70, 74, 84, 85, 86, 89, 93, 95, 103, 105, 107]
     },
     {

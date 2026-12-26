@@ -11,13 +11,13 @@ Each bound $k(n, m) \ge N + 1$ is witnessed by a circulant oriented graph $\oper
 | $(n, m)$ | New lower bound | Witness order $N$ | Out-degree $|S|$ | Arcs | Exact $\alpha(G)$ | Exact $\mathrm{tt}(G)$ | Total $TT_{m-1}$ | Prior best available lower bound |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
 | $(10, 3)$ | **$k(10, 3) \ge$ <!-- const:k10_3_bound -->68<!-- /const -->** | <!-- const:k10_3_order -->67<!-- /const --> | <!-- const:k10_3_outdeg -->9<!-- /const --> | <!-- const:k10_3_arcs -->603<!-- /const --> | 9 | 2 | <!-- const:k10_3_tt_prev_total -->603<!-- /const --> | $61$ (monotonicity from $k(9,3) \ge 61$; $R(3,10) \ge 40$; blowup $28$) |
-| $(7, 4)$ | **$k(7, 4) \ge$ <!-- const:k7_4_bound -->100<!-- /const -->** | <!-- const:k7_4_order -->99<!-- /const --> | <!-- const:k7_4_outdeg -->20<!-- /const --> | <!-- const:k7_4_arcs -->1980<!-- /const --> | 6 | 3 | <!-- const:k7_4_tt_prev_total -->6930<!-- /const --> | $78$ (monotonicity from $k(6,4) \ge 78$; blowup $6 \cdot 7 + 1 = 43$) |
-| $(5, 5)$ | **$k(5, 5) \ge$ <!-- const:k5_5_bound -->111<!-- /const -->** | <!-- const:k5_5_order -->110<!-- /const --> | <!-- const:k5_5_outdeg -->28<!-- /const --> | <!-- const:k5_5_arcs -->3080<!-- /const --> | 4 | 4 | <!-- const:k5_5_tt_prev_total -->32120<!-- /const --> | $78$ (monotonicity from $k(4,5) \ge 78$; blowup $4 \cdot 13 + 1 = 53$) |
+| $(7, 4)$ | **$k(7, 4) \ge$ <!-- const:k7_4_bound -->100<!-- /const -->** | <!-- const:k7_4_order -->99<!-- /const --> | <!-- const:k7_4_outdeg -->20<!-- /const --> | <!-- const:k7_4_arcs -->1980<!-- /const --> | 6 | 3 | <!-- const:k7_4_tt_prev_total -->6930<!-- /const --> | $84$ (disjoint-union baseline $k(7,4) \ge 84$, gain $+16$; note $k(6,4) \ge 78$ with $k(2,4)=8$ gives $85$, gain $+15$) |
+| $(5, 5)$ | **$k(5, 5) \ge$ <!-- const:k5_5_bound -->111<!-- /const -->** | <!-- const:k5_5_order -->110<!-- /const --> | <!-- const:k5_5_outdeg -->28<!-- /const --> | <!-- const:k5_5_arcs -->3080<!-- /const --> | 4 | 4 | <!-- const:k5_5_tt_prev_total -->32120<!-- /const --> | $91$ (disjoint-union baseline $k(5,5) \ge 91$ via $k(4,5) \ge 78$ and $k(2,5) = 14$, gain $+20$) |
 | $(4, 6)$ | **$k(4, 6) \ge$ <!-- const:k4_6_bound -->112<!-- /const -->** | <!-- const:k4_6_order -->111<!-- /const --> | <!-- const:k4_6_outdeg -->35<!-- /const --> | <!-- const:k4_6_arcs -->3885<!-- /const --> | 3 | 5 | <!-- const:k4_6_tt_prev_total -->168054<!-- /const --> | $82$ (blowup $3 \cdot 27 + 1 = 82$; monotonicity $k(4,5) \ge 78, k(3,6) \ge 73$) |
 
 Baseline reproduction included in `witnesses.json`: $k(3, 4) \ge$ <!-- const:baseline_k34_bound -->21<!-- /const --> via a <!-- const:baseline_k34_order -->20<!-- /const -->-vertex circulant matching the exact value $k(3, 4) = 21$.
 
-Canonical witness file digest (`witnesses.json`): `<!-- const:witnesses_sha256 -->139992e831603faa8c027eb44791a49a5a11a6097007b2c3f4f87b1981931c33<!-- /const -->` (<!-- const:witness_count -->4<!-- /const --> new records).
+Canonical witness file digest (`witnesses.json`): `<!-- const:witnesses_sha256 -->449363812d84922ee74d790ec18ee34d74da91ea3c5e1b1be2d52527abde74d9<!-- /const -->` (<!-- const:witness_count -->4<!-- /const --> new records).
 
 ## Explicit Circulant Generator Sets $S$
 
